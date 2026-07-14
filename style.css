@@ -1,0 +1,81 @@
+/* Slider Container */
+.slider-container {
+    width: 80%; /* Adjust width as needed */
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px 0;
+    background-color: #f4f4f4; /* Light background color for contrast */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Individual Slider Item */
+.slider-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #ffffff; /* White background for each slider item */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slider-item:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+/* Slider Image */
+.slider-image {
+    width: 200px; /* Set width for uniform size */
+    height: 200px; /* Set height for uniform size */
+    object-fit: cover; /* Ensure images are properly cropped */
+    border-radius: 50%; /* Make the image circular */
+    margin-bottom: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Band Details */
+.band-details h3 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333333; /* Darker color for better readability */
+}
+
+.band-details p {
+    font-size: 1rem;
+    color: #666666; /* Slightly lighter color for descriptions */
+    max-width: 400px; /* Restrict width for better readability */
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Slick Dots (Pagination) */
+.slick-dots {
+    position: static; /* Keep dots below the slider */
+    margin-top: 15px;
+}
+
+.slick-dots li button:before {
+    font-size: 12px;
+    color: #666666; /* Color of the inactive dots */
+}
+
+.slick-dots li.slick-active button:before {
+    color: #333333; /* Color of the active dot */
+}
+
+/* Slick Arrows */
+.slick-prev, .slick-next {
+    font-size: 20px;
+    color: #333333;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.slick-prev:hover, .slick-next:hover {
+    color: #666666;
+}
